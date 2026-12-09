@@ -4,7 +4,7 @@
 
 Most organizations collect far more data than they use. Closing that gap between raw data and real decisions is the work I care about.
 
-I am Yash Takte, a data professional with experience across data engineering, data science, analytics, and AI/ML applications. I recently completed my Master's in Data Science at Indiana University Bloomington (GPA 3.87/4.0), and I hold a Bachelor's in Computer Engineering from Amrutvahini College of Engineering, India (GPA 9.31/10.0).
+I am Yash Takte, a data professional with experience across data engineering, data science, analytics, and AI/ML applications. I recently completed my Master's in Data Science at Indiana University Bloomington (GPA 3.87/4.0), and I hold a Bachelor's in Computer Engineering from Amrutvahini College of Engineering, India (GPA 9.31/10.0). I am currently working as an Associate Data Analyst at VaynerMedia, NY.
 
 My work centers on the full data lifecycle: building production ETL/ELT pipelines and cloud data warehouses, modeling and testing data so it can be trusted, analyzing complex datasets, running A/B tests and attribution analysis, developing machine learning models, building LLM and RAG-powered AI applications, and creating reporting and dashboards that business teams actually use.
  
